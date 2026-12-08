@@ -1,25 +1,86 @@
-# Hi, I'm Cameron 👋
+# hey, i'm cam.
 
-**Developer bridging the gap between hardware and software. Specializing in low-level architecture, custom kernel development, and pushing PC hardware to its limits.**
+I spend an unreasonable amount of time making operating systems run on things they aren't supposed to.
 
-I am a systems programmer who enjoys dismantling and optimizing complex machines, whether that means architecting a custom memory management system, overclocking hardware, or tuning an engine. 
+I'm from Texas. I spend almost as much time working on cars, and at some point the two hobbies started to overlap. I wanted to change how my Infiniti shifted, so I started digging through its transmission ROM. Right now, I'm working on getting macOS to run on a Raspberry Pi.
 
-### 🚀 What I'm Building
-* **[AuraDE](https://github.com/Cam396/aurade):** An unofficial ChromiumOS Ash-based desktop environment for Arch Linux, with Wayland/X11 support, hardware integration, recovery tooling, and optional local AI.
-* **axonOS:** Developing a custom Unix-like operating system from the ground up. Currently focused on engineering the core low-level components, including the kernel architecture, task scheduler, and memory management subsystems.
-* **Project GOAT:** Training and evaluating Gemma 4 12B as a compiler and execution-verified specialist for OS, firmware, and low-level systems development, with the long-term goal of pushing a small open model toward frontier-level performance. 
-### 🛠️ Hardware & Systems
+I play clarinet, flute and saxophone, too. Currently trying to get through Doppler without running out of breath. I also grow papaya and citrus trees.
 
-* Custom PC architecture, CPU/GPU overclocking, VBIOS modification, and deep-level hardware troubleshooting
+[𝕏 @camtheclarinet](https://x.com/camtheclarinet) · [Email me](mailto:cameron.paynevmware@gmail.com) · [What I've been committing](https://github.com/Cam396?tab=overview) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACam396)
 
-### 🏎️ Beyond the Keyboard
+## currently: making a Pi into a Mac
 
-When I'm not compiling kernels or benchmarking rigs, you can usually find me:
-* **In the garage:** Repairing and modifying cars (currently keeping a 2004 Infiniti FX45 and a 1999 Ford Expedition on the road).
-* **Playing music:** Practicing the clarinet, flute, and saxophone, often working on classical pieces like Fauré's *Fantasie*.
-* **Outdoors:** Tending to my papaya and orange trees.
+<a href="https://github.com/Cam396/projectmalum"><img align="right" width="320" src="https://raw.githubusercontent.com/Cam396/projectmalum/main/docs/assets/pi5-macos27-desktop.png" alt="Project Malum desktop capture"></a>
 
-### 📫 Contact Me
+**[Project Malum](https://github.com/Cam396/projectmalum)** started as an experiment with ravynOS and Apple's userspace. Now I'm working on the Pi 5 itself: XNU, ARM64 instruction translation, BCM2712 drivers and a Metal stack for VideoCore VII.
 
-* **Email:** [cameron.paynevmware@gmail.com](mailto:cameron.paynevmware@gmail.com)
-* Always happy to chat about OS architecture, hardware tuning, or automotive mods!
+The part I'm most interested in is the GPU. I want to get as close as possible to the performance the same hardware would have under Linux. Getting a desktop on screen is only the beginning of that problem.
+
+[Source](https://github.com/Cam396/projectmalum) · [Porting guide](https://github.com/Cam396/projectmalum/blob/main/docs/MACOS-27-PI5-PORTING-GUIDE.md) · [GPU demo](https://github.com/Cam396/projectmalum/blob/main/docs/assets/malum-v3d-3d-hw.png)
+
+<br clear="both" />
+
+## a few things I've made
+
+<a href="https://github.com/Cam396/aurade"><img align="right" width="215" src="https://raw.githubusercontent.com/Cam396/aurade/main/assets/aurade-banner-1.3.2.png" alt="AuraDE artwork"></a>
+
+**[AuraDE](https://github.com/Cam396/aurade)**
+
+I wanted the ChromeOS desktop on Arch, with pacman and control over the underlying system. This is the result. You can [download the ISO](https://github.com/Cam396/aurade/releases/latest) and run it in a VM.
+
+<br clear="both" />
+
+**[The CG401 project](https://github.com/Cam396/fx45-re5r05a-tcm-cg401)**
+
+My 2004 FX45 has a five-speed automatic controlled by a Bosch GS19. I wanted to know exactly what the factory computer was doing during a shift. I've mapped 422 calibration items so far, including shift schedules, pressure and torque management. The [plots and reports](https://github.com/Cam396/fx45-re5r05a-tcm-cg401/tree/main/img) are probably my favorite part of the repo.
+
+**Project GOAT**
+
+An experiment in training small models to work on kernels and firmware. I'm interested in what happens when you evaluate them on code that actually compiles and runs, rather than just on the answer they produce.
+
+## patches I've sent upstream
+
+- **[Snapintosh](https://github.com/Snapintosh/Snapintosh)** — ARM64 hypervisor work; [DVFS](https://github.com/Snapintosh/Snapintosh/pull/2), [ID registers](https://github.com/Snapintosh/Snapintosh/pull/3) and [other patches](https://github.com/Snapintosh/Snapintosh/pulls?q=is%3Apr+author%3ACam396).
+- **[sharpness6](https://github.com/mastery3/sharpness6)** — [v2.0.0 overhaul](https://github.com/mastery3/sharpness6/pull/20). One shared codebase across 19 Minecraft versions.
+
+## the stuff that didn't go to plan
+
+A few detours from older projects:
+
+- **DarwinGTS3:** iPadOS 16 on a Galaxy Tab S3. Got GPU acceleration and roughly 20 FPS. Getting to 60 FPS turned into a fight with WindowServer, storage latency and a very hot Snapdragon 820.
+- **Galaxy S20 / iOS 16.5:** Got into the App Store with a companion Hackintosh. Browsing worked; installing apps didn't.
+- **Early macOS on Pi experiments:** Tried trap-and-emulate before going down the static binary translation route. More than five minutes of waiting, and still no WindowServer. Part of what eventually became Malum.
+- **LG Gram / Tiger Lake Hackintosh:** Made it to Tahoe Recovery. USB didn't work initially, which is a rather inconvenient place to be without USB.
+- **Nuclear Overwatch:** An older project with a terminal UI that would start a session and immediately exit. The Python module was missing its entry point.
+
+There's also a Godot experiment called *The Architect's Wilderness*, a puzzle game built around musical intervals, frequency modulation and thermodynamics. A slightly different kind of rabbit hole.
+
+## the garage
+
+| | |
+| :--- | :--- |
+| 2021 Infiniti Q60 Red Sport | 466 whp on E30; track days and too much time looking at logs. |
+| 2004 Infiniti FX45 | VK45DE, RE5R05A; the reason I started mapping a transmission controller. |
+| 1999 Ford Expedition | Old EEC-V PCM, big tires. Another firmware rabbit hole. |
+
+## currently on my music stand
+
+I play clarinet, flute and saxophone. At the moment, I'm working on **Franz Doppler's *Fantaisie pastorale hongroise*, Op. 26** on flute. [Score on IMSLP](https://imslp.org/wiki/Fantaisie_pastorale_hongroise%2C_Op.26_%28Doppler%2C_Franz%29)
+
+I'm always looking for more clarinet repertoire, especially pieces with the same kind of character as Doppler's fantasy. Send me recommendations if you play.
+
+## lately on github
+
+<a href="https://github.com/Cam396?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Cam396&amp;theme=github_dark"><img width="100%" alt="Cam396's contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Cam396&amp;theme=github"></picture></a>
+
+<details>
+<summary>More stats</summary>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Cam396&amp;theme=github_dark"><img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Cam396&amp;theme=github"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Cam396&amp;theme=github_dark&amp;utcOffset=-6"><img width="48%" alt="Commit activity by hour" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Cam396&amp;theme=github&amp;utcOffset=-6"></picture>
+</p>
+
+</details>
+
+If you're doing something similar, or have a piece of hardware nobody has figured out yet, [get in touch](mailto:cameron.paynevmware@gmail.com).
