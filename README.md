@@ -6,7 +6,7 @@ I'm from Texas. I spend almost as much time working on cars, and at some point t
 
 I play clarinet, flute and saxophone, too. Currently trying to get through Doppler without running out of breath. I also grow papaya and citrus trees.
 
-[𝕏 @camtheclarinet](https://x.com/camtheclarinet) · [Email me](mailto:cameron.paynevmware@gmail.com) · [What I've been committing](https://github.com/Cam396?tab=overview) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACam396)
+[𝕏 @camtheclarinet](https://x.com/camtheclarinet) · [Email me](mailto:cameron.paynevmware@gmail.com) · [What I've been committing](https://github.com/Cam396?tab=overview) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3ACam396) · [Sponsor](https://github.com/sponsors/Cam396)
 
 ## currently: making a Pi into a Mac
 
@@ -68,6 +68,12 @@ There's also a Godot experiment called *The Architect's Wilderness*, a puzzle ga
 I play clarinet, flute and saxophone. At the moment, I'm working on **Franz Doppler's *Fantaisie pastorale hongroise*, Op. 26** on flute. [Score on IMSLP](https://imslp.org/wiki/Fantaisie_pastorale_hongroise%2C_Op.26_%28Doppler%2C_Franz%29)
 
 I'm always looking for more clarinet repertoire, especially pieces with the same kind of character as Doppler's fantasy. Send me recommendations if you play.
+
+## keeping the experiments going
+
+Most of what I build eventually requires another questionable hardware purchase.
+
+If you find my work interesting and want to help fund the hardware, testing, and infrastructure behind it, you can [sponsor my work on GitHub](https://github.com/sponsors/Cam396). Everything stays open.
 
 ## lately on github
 
